@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>제품소개 | IHE</title>
+  <meta name="description" content="IHE의 두 사업 축 — 소재 사업(전구체 합성·고순도 정제)과 설비 사업(전구체 정제설비, 수전해 설비)을 소개합니다." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="IHE 홈">
+        <img class="logo__img" src="images/IHE_logo_transparent.png" alt="IHE" />
+        <span class="logo__divider"></span>
+        <span class="logo__sub" data-i18n="logo.sub">Precursor Materials &amp; Systems</span>
+      </a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a class="nav__link" href="about.html" data-i18n="nav.about">회사소개</a>
+        <a class="nav__link is-active" href="products.html" data-i18n="nav.products">제품소개</a>
+        <a class="nav__link" href="rnd.html" data-i18n="nav.rnd">연구개발</a>
+        <a class="nav__link" href="contact.html" data-i18n="nav.contact">고객문의</a>
+        <div class="lang" role="group" aria-label="언어 선택">
+          <button class="lang__btn" data-lang="ko">KO</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+          <button class="lang__btn" data-lang="zh">中</button>
+        </div>
+        <a class="btn btn--primary nav__cta" href="contact.html" data-i18n="cta.inquiry">문의하기</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang" role="group" aria-label="언어 선택">
+          <button class="lang__btn" data-lang="ko">KO</button>
+          <button class="lang__btn" data-lang="en">EN</button>
+          <button class="lang__btn" data-lang="zh">中</button>
+        </div>
+        <a class="btn btn--primary" href="contact.html" data-i18n="cta.inquiry">문의하기</a>
+        <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html" data-i18n="bc.home">HOME</a> / <span data-i18n="nav.products">제품소개</span></div>
+        <h1 data-i18n="prod.hero.t">제품소개</h1>
+        <p data-i18n="prod.hero.d">IHE의 사업은 두 축으로 이뤄집니다 — 프리커서를 직접 만드는 <strong>소재 사업</strong>, 그리고 그 소재를 만드는 <strong>설비 사업</strong>.</p>
+      </div>
+    </section>
+
+    <!-- ===== 소재 사업 ===== -->
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker" data-i18n="prod.mat.kicker">01 — Materials Business</span>
+          <h2 class="display" data-i18n="prod.mat.title">소재 사업 — 합성과 정제</h2>
+          <p class="lead" data-i18n="prod.mat.lead">반도체 박막 증착(ALD/CVD) 공정용 프리커서를 직접 합성하고, 고순도로 정제해 공급합니다.</p>
+        </div>
+
+        <!-- 전구체 합성 -->
+        <div class="product" id="synthesis">
+          <div class="product__media reveal">
+            <span class="product__tag">Synthesis</span>
+            <svg viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="55" r="13" fill="#fff" stroke="#e60012" stroke-width="2"/>
+              <circle cx="110" cy="45" r="10" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <circle cx="135" cy="85" r="12" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <circle cx="85" cy="95" r="9" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <path d="M72 52l28-6M118 52l12 26M101 88l24-3M70 66l12 22" stroke="#3c4a5e" stroke-width="2"/>
+              <circle cx="60" cy="55" r="3" fill="#e60012"/><circle cx="110" cy="45" r="2.5" fill="#1653dc"/><circle cx="135" cy="85" r="2.5" fill="#1653dc"/><circle cx="85" cy="95" r="2.5" fill="#1653dc"/>
+            </svg>
+          </div>
+          <div class="product__body reveal" data-delay="1">
+            <h3 data-i18n="prod.syn.t">전구체 합성<br />Precursor Synthesis</h3>
+            <p data-i18n="prod.syn.d">반도체 증착 공정에 사용되는 프리커서(전구체)를 자체 기술로 합성합니다. 분자 설계와 합성 공정 제어를 통해 공정 적합성과 재현성을 확보합니다.</p>
+            <dl class="spec">
+              <div class="spec__row"><dt data-i18n="prod.syn.s1k">대상 공정</dt><dd data-i18n="prod.syn.s1v">ALD · CVD 박막 증착</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.syn.s2k">핵심 역량</dt><dd data-i18n="prod.syn.s2v">분자 설계 · 합성 공정 제어</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.syn.s3k">공급 형태</dt><dd data-i18n="prod.syn.s3v">고객 공정 요구에 맞춘 맞춤 합성</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- 고순도 정제 -->
+        <div class="product product--rev" id="purification">
+          <div class="product__media reveal">
+            <span class="product__tag">Purification</span>
+            <svg viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="55" y="20" width="40" height="110" rx="9" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <rect x="115" y="45" width="34" height="85" rx="8" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <path d="M95 60h20" stroke="#1653dc" stroke-width="2"/>
+              <path d="M65 35h20M65 45h20M65 55h13M65 65h20" stroke="#1653dc" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="132" cy="75" r="7" fill="#eaf1ff" stroke="#1653dc" stroke-width="2"/>
+              <text x="132" y="105" text-anchor="middle" font-family="monospace" font-size="13" font-weight="700" fill="#e60012">6N</text>
+            </svg>
+          </div>
+          <div class="product__body reveal" data-delay="1">
+            <h3 data-i18n="prod.pur.t">고순도 정제<br />High-purity Purification</h3>
+            <p data-i18n="prod.pur.d">합성된 프리커서를 증류·정밀여과 공정으로 초고순도까지 정제합니다. 파티클과 금속 불순물을 ppb 수준으로 제어해 공정 수율과 안정성을 높입니다.</p>
+            <dl class="spec">
+              <div class="spec__row"><dt data-i18n="prod.pur.s1k">정제 방식</dt><dd data-i18n="prod.pur.s1v">증류 · 정밀여과 복합 정제</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.pur.s2k">목표 순도</dt><dd data-i18n="prod.pur.s2v">6N(99.9999%) 이상 등급</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.pur.s3k">불순물 관리</dt><dd data-i18n="prod.pur.s3v">금속 불순물 ppb 수준 제어</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 설비 사업 ===== -->
+    <section class="section section--gray" id="equipment">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker" data-i18n="prod.eq.kicker">02 — Equipment Business</span>
+          <h2 class="display" data-i18n="prod.eq.title">설비 사업 — 정제와 수전해</h2>
+          <p class="lead" data-i18n="prod.eq.lead">소재 정제와 청정 수소 생산을 위한 설비를 고객 공정에 맞춰 설계·제작합니다.</p>
+        </div>
+
+        <!-- 전구체 정제설비 -->
+        <div class="product" id="purifier">
+          <div class="product__media reveal">
+            <span class="product__tag">Purification System</span>
+            <svg viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="20" width="40" height="110" rx="8" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <rect x="120" y="40" width="40" height="90" rx="8" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <path d="M80 60h40" stroke="#1653dc" stroke-width="2"/>
+              <path d="M80 60c20 0 20 30 40 30" stroke="#1653dc" stroke-width="2" stroke-dasharray="4 4"/>
+              <path d="M50 35h20M50 45h20M50 55h12" stroke="#1653dc" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="140" cy="70" r="9" fill="#eaf1ff" stroke="#1653dc" stroke-width="2"/>
+              <path d="M60 130v8M140 130v8" stroke="#1653dc" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="product__body reveal" data-delay="1">
+            <h3 data-i18n="prod.purif.t">전구체 정제설비<br />Precursor Purification System</h3>
+            <p data-i18n="prod.purif.d">프리커서를 초고순도로 정제하는 설비입니다. 증류·정밀여과 공정을 통합 설계해 목표 순도와 생산량을 동시에 만족시킵니다.</p>
+            <dl class="spec">
+              <div class="spec__row"><dt data-i18n="prod.purif.s1k">정제 방식</dt><dd data-i18n="prod.purif.s1v">증류 · 정밀여과 기반 복합 정제</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.purif.s2k">목표 순도</dt><dd data-i18n="prod.purif.s2v">6N(99.9999%) 이상 대응</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.purif.s3k">적용 분야</dt><dd data-i18n="prod.purif.s3v">반도체 · 디스플레이 소재 공정</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- 수전해 설비 -->
+        <div class="product product--rev" id="electrolysis">
+          <div class="product__media reveal">
+            <span class="product__tag">Water Electrolysis</span>
+            <svg viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="35" y="35" width="130" height="80" rx="10" fill="#fff" stroke="#1653dc" stroke-width="2"/>
+              <path d="M70 50v50M100 50v50M130 50v50" stroke="#1653dc" stroke-width="2"/>
+              <path d="M55 45 53 65h6l-2 18" stroke="#e60012" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="115" cy="62" r="3" fill="#1653dc"/><circle cx="125" cy="72" r="3" fill="#1653dc"/><circle cx="118" cy="82" r="3" fill="#1653dc"/>
+              <path d="M35 75H20M165 75h15" stroke="#1653dc" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="product__body reveal" data-delay="1">
+            <h3 data-i18n="prod.elec.t">수전해 설비<br />Water Electrolysis System</h3>
+            <p data-i18n="prod.elec.d">물(H₂O)을 전기분해해 고순도 수소(H₂)를 생산하는 친환경 설비입니다. 재생에너지와 연계하면 탄소 배출 없는 그린수소를 생산할 수 있습니다.</p>
+            <dl class="spec">
+              <div class="spec__row"><dt data-i18n="prod.elec.s1k">생산 원리</dt><dd data-i18n="prod.elec.s1v">물의 전기분해 (Electrolysis)</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.elec.s2k">생산물</dt><dd data-i18n="prod.elec.s2v">고순도 수소 · 산소</dd></div>
+              <div class="spec__row"><dt data-i18n="prod.elec.s3k">적용 분야</dt><dd data-i18n="prod.elec.s3v">그린수소 · 에너지 저장 · 산업용 가스</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 공통 강점 -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="kicker" data-i18n="prod.adv.kicker">Advantages</span>
+          <h2 class="display" data-i18n="prod.adv.t">IHE를 선택하는 이유</h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <div class="card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></div>
+            <h3 data-i18n="prod.adv.c1.t">합성–정제 통합</h3>
+            <p data-i18n="prod.adv.c1.d">소재 합성부터 정제, 설비까지 한 곳에서 이어지는 통합 역량을 갖췄습니다.</p>
+          </article>
+          <article class="card reveal" data-delay="1">
+            <div class="card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3 data-i18n="prod.adv.c2.t">검증된 순도</h3>
+            <p data-i18n="prod.adv.c2.d">ppb 수준의 불순물 관리로 6N+ 고순도를 안정적으로 구현합니다.</p>
+          </article>
+          <article class="card reveal" data-delay="2">
+            <div class="card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+            <h3 data-i18n="prod.adv.c3.t">맞춤 설계</h3>
+            <p data-i18n="prod.adv.c3.d">고객의 공정·생산량·설치 조건에 맞춰 1:1로 설계·제작합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section--tight">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band__txt">
+            <h2 data-i18n="prod.cta.t">필요한 사양이 있으신가요?</h2>
+            <p data-i18n="prod.cta.d">소재 또는 설비 사양을 알려주시면 최적의 솔루션을 제안해 드립니다.</p>
+          </div>
+          <a class="btn btn--light btn--lg" href="contact.html" data-i18n="prod.cta.btn">사양 문의하기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo"><img src="images/IHE_logo_transparent.png" alt="IHE" /></span>
+          <p data-i18n="footer.desc">㈜아이에이치이(IHE)는 반도체 공정용 프리커서를 직접 합성·정제하고, 정제설비와 수전해 설비를 제조하는 소재·설비 기업입니다.</p>
+        </div>
+        <div class="footer-col">
+          <h5 data-i18n="footer.menu">메뉴</h5>
+          <ul>
+            <li><a href="about.html" data-i18n="nav.about">회사소개</a></li>
+            <li><a href="products.html" data-i18n="nav.products">제품소개</a></li>
+            <li><a href="rnd.html" data-i18n="nav.rnd">연구개발</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">고객문의</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 data-i18n="footer.biz">사업영역</h5>
+          <ul>
+            <li><a href="products.html#materials" data-i18n="footer.b1">소재 사업 (합성·정제)</a></li>
+            <li><a href="products.html#equipment" data-i18n="footer.b2">설비 사업 (정제·수전해)</a></li>
+            <li><a href="rnd.html" data-i18n="footer.b3">연구개발</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 data-i18n="footer.contact">문의</h5>
+          <ul>
+            <li><a href="mailto:rnd@ihe.co.kr">rnd@ihe.co.kr</a></li>
+            <li><a href="tel:+820000000000" data-i18n="footer.tel">대표전화 안내</a></li>
+            <li><a href="contact.html" data-i18n="footer.map">오시는 길</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="mono">© <span id="year">2026</span> IHE Co., Ltd.</span>
+        <span data-i18n="footer.legal">㈜아이에이치이 (IHE Co., Ltd.) · 대표 임성준 · 사업자등록번호 832-81-02888 · 충북 음성군 맹동면 태정로 111, 304호</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
